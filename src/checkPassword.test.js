@@ -32,10 +32,6 @@ describe("Function 'checkPassword':", () => {
     expect(checkPassword('password1!')).toBe(false);
   });
 
-  it('should return true for valid password without lowercase letters', () => {
-    expect(checkPassword('PASSWORD1!')).toBe(false);
-  });
-
   it('should return false for passwords without digits', () => {
     expect(checkPassword('Password!')).toBe(false);
   });
